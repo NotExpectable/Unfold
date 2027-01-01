@@ -1,0 +1,27 @@
+name: GildedChains
+version: '1.0'
+main: gilded.GildedChains
+api-version: '1.21.11'
+commands:
+  thanatos:
+    description: Give Thanatos
+    usage: /thanatos give <player>
+    permission: gildedchains.admin
+  legendary:
+    description: Reset both legendaries
+    permission: gildedchains.admin
+  aurelius:
+    description: Give Aurelius
+    usage: /aurelius <give|kills> <player>
+    permission: gildedchains.admin
+  aegis:
+    description: Give the Controller of Aegis
+    usage: /aegis give <player>
+    permission: gildedchains.admin
+  gildedchains:
+    description: Restore the Gilded Chains
+    usage: /gildedchains restore
+    permission: gildedchains.admin
+permissions:
+  gildedchains.admin:
+    default: op

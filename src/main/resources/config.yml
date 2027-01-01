@@ -1,0 +1,28 @@
+# damage is in health points: 2 = 1 heart
+announce: true
+charges: 2
+recharge-seconds: 8
+range: 100
+chain-speed: 5.0
+reel: { acceleration: 0.14, top-speed: 1.6 }
+true-damage: { golden: 3, slam: 6, anchor: 6, anchor-tick: 1, big-anchor: 9 }
+parry-hold: { distance: 3, seconds: 15 }
+cooldowns: { anchor: 14, parry: 20 }
+pull: { acceleration: 0.32, top-speed: 2.3 }
+launch: { min-distance: 30, max-distance: 60 }
+slam: { radius: 4, min-fall: 3 }
+# each entry: sound volume pitch
+sounds:
+  shot: ["block.chain.break 1 0.8", "item.armor.equip_chain 0.8 1.2", "item.trident.throw 0.4 1.3"]
+  hit: ["item.trident.hit 1 1.2", "block.bell.use 0.4 1.8"]
+  slam: ["block.wool.place 1 0.5", "entity.wind_charge.wind_burst 0.9 0.7", "block.powder_snow.break 0.8 0.6", "block.amethyst_block.chime 0.6 0.8", "item.mace.smash_ground 0.3 1"]
+  anchor: ["block.note_block.bass 1 0.5", "block.bell.resonate 0.8 0.5", "block.beacon.activate 0.9 0.6"]
+  anchor-stick: ["block.note_block.bass 1 0.5", "block.bell.resonate 1 0.7"]
+  big-shot: ["item.trident.throw 1 0.6", "block.chain.break 1 0.5"]
+  hang: ["block.amethyst_block.chime 0.6 1.2"]
+  parry-start: ["block.beacon.power_select 0.7 1.6"]
+  parry: ["block.anvil.place 0.4 2", "item.trident.hit 0.7 1.6", "block.amethyst_block.chime 1 1.4"]
+  crafted: ["block.bell.use 1 0.8"]
+  # a sound listed twice plays twice, which makes it louder
+  parry-cling: ["block.chain.place 1 1.3", "block.chain.break 1 1.6", "block.chain.break 1 1.6", "block.anvil.place 0.5 1.9"]
+  parry-hit: ["block.anvil.place 0.7 2", "block.anvil.place 0.3 2", "item.trident.hit 1 1.6", "item.trident.hit 1 1.6", "block.chain.break 1 1.8", "block.amethyst_block.chime 1 1.4", "block.amethyst_block.chime 1 1.4", "block.bell.use 0.6 2"]
